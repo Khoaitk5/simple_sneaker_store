@@ -1,0 +1,583 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Nike Air Max 90",
+      "brand": "Nike",
+      "price": 120,
+      "stock": 14,
+      "color": "Black",
+      "category": "Running",
+      "material": "Mesh",
+      "gender": "Unisex",
+      "rating": 4.5,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "description": "Giày thể thao Nike chính hãng, thiết kế cổ điển với công nghệ Air Max hiện đại."
+    },
+    {
+      "id": 2,
+      "name": "Adidas Ultraboost",
+      "brand": "Adidas",
+      "price": 150,
+      "stock": 20,
+      "color": "White",
+      "category": "Running",
+      "material": "Mesh",
+      "gender": "Men",
+      "rating": 4.8,
+      "sizes": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+      "description": "Giày chạy bộ cao cấp của Adidas với công nghệ Boost đệm êm ái."
+    },
+    {
+      "id": 3,
+      "name": "Puma RS-X",
+      "brand": "Puma",
+      "price": 100,
+      "stock": 0,
+      "color": "Red",
+      "category": "Casual",
+      "material": "Synthetic",
+      "gender": "Unisex",
+      "rating": 4.2,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500",
+      "description": "Giày thể thao Puma với thiết kế retro hiện đại, phong cách độc đáo."
+    },
+    {
+      "id": 4,
+      "name": "Converse Chuck Taylor",
+      "brand": "Converse",
+      "price": 60,
+      "stock": 30,
+      "color": "White",
+      "category": "Casual",
+      "material": "Canvas",
+      "gender": "Unisex",
+      "rating": 4.6,
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500",
+      "description": "Giày canvas cổ điển, phong cách trẻ trung và năng động."
+    },
+    {
+      "id": 5,
+      "name": "Vans Old Skool",
+      "brand": "Vans",
+      "price": 70,
+      "stock": 25,
+      "color": "Black",
+      "category": "Skateboard",
+      "material": "Canvas",
+      "gender": "Unisex",
+      "rating": 4.7,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500",
+      "description": "Giày skateboard huyền thoại, biểu tượng của văn hóa đường phố."
+    },
+    {
+      "id": 6,
+      "name": "New Balance 574",
+      "brand": "New Balance",
+      "price": 80,
+      "stock": 18,
+      "color": "Gray",
+      "category": "Running",
+      "material": "Mesh",
+      "gender": "Men",
+      "rating": 4.4,
+      "sizes": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=500",
+      "description": "Giày chạy bộ New Balance với thiết kế cổ điển và thoải mái."
+    },
+    {
+      "id": 7,
+      "name": "Nike Air Force 1",
+      "brand": "Nike",
+      "price": 90,
+      "stock": 12,
+      "color": "White",
+      "category": "Basketball",
+      "material": "Leather",
+      "gender": "Men",
+      "rating": 4.9,
+      "sizes": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500",
+      "description": "Giày bóng rổ cổ điển Nike, biểu tượng của văn hóa hip-hop."
+    },
+    {
+      "id": 8,
+      "name": "Nike Dunk Low",
+      "brand": "Nike",
+      "price": 110,
+      "stock": 22,
+      "color": "Blue",
+      "category": "Skateboard",
+      "material": "Leather",
+      "gender": "Unisex",
+      "rating": 4.5,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "description": "Giày skateboard Nike với thiết kế đơn giản và phong cách."
+    },
+    {
+      "id": 9,
+      "name": "Adidas Stan Smith",
+      "brand": "Adidas",
+      "price": 85,
+      "stock": 28,
+      "color": "White",
+      "category": "Tennis",
+      "material": "Leather",
+      "gender": "Unisex",
+      "rating": 4.6,
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+      "description": "Giày tennis cổ điển Adidas, thiết kế tối giản và thanh lịch."
+    },
+    {
+      "id": 10,
+      "name": "Adidas Superstar",
+      "brand": "Adidas",
+      "price": 95,
+      "stock": 35,
+      "color": "Black",
+      "category": "Basketball",
+      "material": "Leather",
+      "gender": "Unisex",
+      "rating": 4.7,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+      "description": "Giày bóng rổ Adidas với thiết kế shell toe đặc trưng."
+    },
+    {
+      "id": 11,
+      "name": "Puma Suede Classic",
+      "brand": "Puma",
+      "price": 75,
+      "stock": 8,
+      "color": "Black",
+      "category": "Casual",
+      "material": "Suede",
+      "gender": "Unisex",
+      "rating": 4.3,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500",
+      "description": "Giày Puma cổ điển với chất liệu suede mềm mại."
+    },
+    {
+      "id": 12,
+      "name": "Puma Speedcat",
+      "brand": "Puma",
+      "price": 105,
+      "stock": 16,
+      "color": "Red",
+      "category": "Racing",
+      "material": "Synthetic",
+      "gender": "Men",
+      "rating": 4.4,
+      "sizes": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500",
+      "description": "Giày đua xe Puma với thiết kế thể thao và hiện đại."
+    },
+    {
+      "id": 13,
+      "name": "Converse One Star",
+      "brand": "Converse",
+      "price": 65,
+      "stock": 40,
+      "color": "Brown",
+      "category": "Casual",
+      "material": "Suede",
+      "gender": "Unisex",
+      "rating": 4.5,
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500",
+      "description": "Giày Converse với ngôi sao đặc trưng, phong cách retro."
+    },
+    {
+      "id": 14,
+      "name": "Converse Run Star Hike",
+      "brand": "Converse",
+      "price": 130,
+      "stock": 5,
+      "color": "Black",
+      "category": "Casual",
+      "material": "Canvas",
+      "gender": "Unisex",
+      "rating": 4.6,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500",
+      "description": "Giày Converse với đế cao, phong cách streetwear hiện đại."
+    },
+    {
+      "id": 15,
+      "name": "Vans Authentic",
+      "brand": "Vans",
+      "price": 55,
+      "stock": 32,
+      "color": "Navy",
+      "category": "Skateboard",
+      "material": "Canvas",
+      "gender": "Unisex",
+      "rating": 4.5,
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500",
+      "description": "Giày Vans cổ điển, thiết kế đơn giản và thoải mái."
+    },
+    {
+      "id": 16,
+      "name": "Vans Sk8-Hi",
+      "brand": "Vans",
+      "price": 75,
+      "stock": 14,
+      "color": "Black",
+      "category": "Skateboard",
+      "material": "Canvas",
+      "gender": "Unisex",
+      "rating": 4.7,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500",
+      "description": "Giày Vans cao cổ, bảo vệ mắt cá chân khi skateboard."
+    },
+    {
+      "id": 17,
+      "name": "New Balance 550",
+      "brand": "New Balance",
+      "price": 110,
+      "stock": 19,
+      "color": "White",
+      "category": "Casual",
+      "material": "Leather",
+      "gender": "Unisex",
+      "rating": 4.5,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=500",
+      "description": "Giày New Balance với thiết kế retro và đệm êm ái."
+    },
+    {
+      "id": 18,
+      "name": "New Balance 327",
+      "brand": "New Balance",
+      "price": 95,
+      "stock": 26,
+      "color": "Beige",
+      "category": "Running",
+      "material": "Mesh",
+      "gender": "Women",
+      "rating": 4.4,
+      "sizes": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=500",
+      "description": "Giày New Balance với thiết kế hiện đại và năng động."
+    },
+    {
+      "id": 19,
+      "name": "Nike React Element 55",
+      "brand": "Nike",
+      "price": 140,
+      "stock": 11,
+      "color": "Gray",
+      "category": "Running",
+      "material": "Mesh",
+      "gender": "Men",
+      "rating": 4.8,
+      "sizes": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "description": "Giày chạy bộ Nike với công nghệ React đệm siêu nhẹ."
+    },
+    {
+      "id": 20,
+      "name": "Adidas NMD R1",
+      "brand": "Adidas",
+      "price": 135,
+      "stock": 24,
+      "color": "Black",
+      "category": "Running",
+      "material": "Mesh",
+      "gender": "Unisex",
+      "rating": 4.7,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+      "description": "Giày Adidas với công nghệ Boost và thiết kế hiện đại."
+    },
+    {
+      "id": 21,
+      "name": "Puma Future Rider",
+      "brand": "Puma",
+      "price": 85,
+      "stock": 17,
+      "color": "White",
+      "category": "Casual",
+      "material": "Synthetic",
+      "gender": "Unisex",
+      "rating": 4.3,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500",
+      "description": "Giày Puma với thiết kế retro và phong cách đường phố."
+    },
+    {
+      "id": 22,
+      "name": "Converse All Star High",
+      "brand": "Converse",
+      "price": 70,
+      "stock": 38,
+      "color": "Red",
+      "category": "Casual",
+      "material": "Canvas",
+      "gender": "Unisex",
+      "rating": 4.6,
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500",
+      "description": "Giày Converse cao cổ, biểu tượng của văn hóa rock."
+    },
+    {
+      "id": 23,
+      "name": "Vans Slip-On",
+      "brand": "Vans",
+      "price": 60,
+      "stock": 21,
+      "color": "Checkered",
+      "category": "Skateboard",
+      "material": "Canvas",
+      "gender": "Unisex",
+      "rating": 4.5,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500",
+      "description": "Giày Vans không dây, tiện lợi và phong cách."
+    },
+    {
+      "id": 24,
+      "name": "New Balance 990",
+      "brand": "New Balance",
+      "price": 185,
+      "stock": 9,
+      "color": "Gray",
+      "category": "Running",
+      "material": "Mesh",
+      "gender": "Men",
+      "rating": 4.9,
+      "sizes": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=500",
+      "description": "Giày New Balance cao cấp, làm thủ công tại Mỹ."
+    }
+  ],
+  "cart": [],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@shoestore.com",
+      "password": "admin123",
+      "role": "admin",
+      "name": "Admin User"
+    },
+    {
+      "id": 2,
+      "username": "user1",
+      "email": "user1@example.com",
+      "password": "user123",
+      "role": "user",
+      "name": "John Doe"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "John Doe",
+      "customerEmail": "user1@example.com",
+      "shippingAddress": {
+        "address": "nhà th hiếu",
+        "city": "đn",
+        "zipCode": "2093029"
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": "Nike Air Max 90",
+          "brand": "Nike",
+          "price": 120,
+          "stock": 15,
+          "color": "Black",
+          "category": "Running",
+          "material": "Mesh",
+          "gender": "Unisex",
+          "rating": 4.5,
+          "sizes": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+          "description": "Giày thể thao Nike chính hãng, thiết kế cổ điển với công nghệ Air Max hiện đại.",
+          "quantity": 1,
+          "selectedSize": 9
+        }
+      ],
+      "total": 120,
+      "id": 1762799581495,
+      "userId": 2,
+      "status": "completed",
+      "createdAt": "2025-11-10T18:33:01.495Z"
+    }
+  ]
+}
